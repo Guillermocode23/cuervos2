@@ -1,0 +1,173 @@
+
+
+* {
+box-sizing: border-box;
+margin: 0;
+padding: 0;
+}
+
+body {
+min-height: 100vh;
+font-family: "Oswald", sans-serif;
+background-color: #0b1120;
+background-image:
+linear-gradient(rgba(10, 15, 30, 0.72), rgba(10, 15, 30, 0.85)),
+url("https://images.seeklogo.com/logo-png/43/1/club-de-cuervos-logo-png_seeklogo-439592.png");
+background-repeat: no-repeat, repeat;
+background-size: cover, 160px auto;
+background-position: center, top left;
+background-attachment: fixed;
+color: #f1f5f9;
+display: flex;
+justify-content: center;
+align-items: flex-start;
+padding: 40px 20px;
+}
+.contenedor-principal {
+width: 100%;
+max-width: 960px;
+background: rgba(15, 23, 42, 0.72);
+backdrop-filter: blur(12px);
+-webkit-backdrop-filter: blur(12px);
+padding: 28px 32px;
+border-radius: 16px;
+border: 1px solid rgba(255, 255, 255, 0.12);
+box-shadow: 0 12px 40px rgba(0, 0, 0, 0.5);
+}
+h1 {
+font-size: 2rem;
+margin-bottom: 14px;
+color: #38bdf8;
+}
+
+h2 {
+font-size: 1.35rem;
+margin-bottom: 12px;
+color: #7dd3fc;
+}
+
+p {
+font-size: 1.05rem;
+line-height: 1.55;
+margin-bottom: 14px;
+font-weight: 400;
+}
+
+.pregunta {
+font-weight: 700;
+color: #fde047;
+}
+
+.opciones-grid {
+display: grid;
+grid-template-columns: repeat(3, 1fr);
+gap: 14px;
+margin: 22px 0;
+}
+
+.btn-opcion {
+display: flex;
+flex-direction: column;
+justify-content: flex-start;
+text-align: left;
+padding: 16px;
+background: rgba(30, 41, 59, 0.95);
+border: 2px solid #38bdf8;
+border-radius: 12px;
+color: #f8fafc;
+font-family: "Oswald", sans-serif;
+font-size: 0.98rem;
+line-height: 1.4;
+cursor: pointer;
+transition: transform 0.15s ease, background 0.2s ease, box-shadow 0.2s ease;
+}
+
+.btn-opcion:hover {
+background: #0284c7;
+color: #ffffff;
+transform: translateY(-3px);
+box-shadow: 0 6px 16px rgba(2, 132, 199, 0.45);
+}
+
+.btn-opcion strong {
+display: block;
+margin-bottom: 6px;
+font-size: 1.1rem;
+color: #7dd3fc;
+}
+
+.btn-opcion:hover strong {
+color: #ffffff;
+}
+
+.btn-continuar {
+display: inline-block;
+margin-top: 10px;
+padding: 12px 24px;
+background: #0284c7;
+border: none;
+border-radius: 10px;
+color: #ffffff;
+font-family: "Oswald", sans-serif;
+font-size: 1.05rem;
+letter-spacing: 0.5px;
+cursor: pointer;
+transition: background 0.2s ease, transform 0.15s ease;
+}
+
+.btn-continuar:hover {
+background: #0369a1;
+transform: translateY(-2px);
+}
+
+.panel {
+display: grid;
+grid-template-columns: repeat(2, 1fr);
+gap: 12px 20px;
+background: linear-gradient(135deg, #0f172a, #1e293b);
+padding: 16px 18px;
+border-radius: 14px;
+margin-top: 24px;
+border: 1px solid rgba(255, 255, 255, 0.08);
+box-shadow: 0 4px 18px rgba(0, 0, 0, 0.35);
+}
+
+.recurso {
+display: flex;
+flex-direction: column;
+gap: 4px;
+}
+
+.etq {
+font-size: 0.85em;
+font-weight: bold;
+letter-spacing: 0.5px;
+color: #e2e8f0;
+text-transform: uppercase;
+}
+
+.riel {
+height: 14px;
+background: #334155;
+border-radius: 999px;
+overflow: hidden;
+}
+
+.relleno {
+height: 100%;
+border-radius: 999px;
+box-shadow: 0 0 10px currentColor;
+transition: width 0.5s ease;
+}
+
+.val {
+font-size: 0.85em;
+color: #94a3b8;
+text-align: right;
+}
+
+@media (max-width: 768px) {
+.opciones-grid, .panel {
+grid-template-columns: 1fr;
+}
+}
